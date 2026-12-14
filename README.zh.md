@@ -356,14 +356,7 @@ cordis.patch.yml profile bundle patch：插入 ui-gitchat
 
 ## 路线图
 
-- [x] 原生 DSH 视图、fork、归档/恢复、JSON
-- [x] 亮色/深色/动态范围主题按钮
-- [x] 所有操作的悬停/聚焦 tooltip
-- [x] 独立预览与演示 GIF
-- [ ] 分支并排对比视图
-- [ ] 跨分支搜索
-- [ ] 可选的真删除（显式确认 + 备份）
-- [ ] 更多模型 provider 预设
+GitChat 0.1 是预览版。[ROADMAP.md](ROADMAP.md) 说明了方向，其中包括 **V2.0 —— Agent 探索**：围绕四个操作展开，Fork → Diff → Merge / Discard。
 
 ## 参与贡献
 

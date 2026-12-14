@@ -356,14 +356,8 @@ cordis.patch.yml profile bundle patch inserting ui-gitchat
 
 ## Roadmap
 
-- [x] Native DSH view, forks, archive/restore, JSON
-- [x] Theme-native light/dark/dynamic-range buttons
-- [x] Hover/focus tooltips for every action
-- [x] Standalone preview and demo GIF
-- [ ] Branch comparison view (side-by-side transcripts)
-- [ ] Search across branches
-- [ ] Optional true-delete with explicit confirmation and backup
-- [ ] More model-provider presets
+GitChat 0.1 is a preview. [ROADMAP.md](ROADMAP.md) describes the direction, including the
+**V2.0 — Agent Exploration** plan built around four operations: Fork → Diff → Merge / Discard.
 
 ## Contributing
 
