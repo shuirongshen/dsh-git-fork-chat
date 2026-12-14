@@ -15,6 +15,9 @@ browser-screenshots/
 test-out.log
 coverage/
 
+# Locally generated document exports
+/README.*.pdf
+
 # Built artifacts are intentionally tracked:
 #   lib/           host + browser bundles
 #   preview/*.js   standalone preview bundle
