@@ -13,7 +13,7 @@ fork any turn, inherit the full context, and manage branches visually — withou
 [![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-%E2%89%A5%200.2.1--rc.3-4d6bfe?style=flat-square)](#requirements)
 [![React Flow](https://img.shields.io/badge/React%20Flow-12-ff0072?style=flat-square)](https://reactflow.dev)
 [![Node](https://img.shields.io/badge/Node-22%2B-339933?style=flat-square)](#requirements)
-[![Status](https://img.shields.io/badge/status-early%20preview-f59e0b?style=flat-square)](#roadmap)
+[![Status](https://img.shields.io/badge/status-v1.0.0%20stable-2ea44f?style=flat-square)](#roadmap)
 
 [English](README.md) · [简体中文](README.zh.md)
 
@@ -356,7 +356,7 @@ cordis.patch.yml profile bundle patch inserting ui-gitchat
 
 ## Roadmap
 
-GitChat 0.1 is a preview. [ROADMAP.md](ROADMAP.md) describes the direction, including the
+GitChat 1.0 is the first stable release. [ROADMAP.md](ROADMAP.md) describes the direction, including the
 **V2.0 — Agent Exploration** plan built around four operations: Fork → Diff → Merge / Discard.
 
 ## Contributing

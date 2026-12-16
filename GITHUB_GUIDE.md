@@ -753,14 +753,14 @@ git status
 当插件到一个稳定点，可以打 tag：
 
 ```powershell
-git tag -a v0.1.0 -m "GitChat 0.1.0"
-git push origin v0.1.0
+git tag -a v1.0.0 -m "GitChat 1.0.0"
+git push origin v1.0.0
 ```
 
 然后：
 
 1. GitHub 仓库 → **Releases** → **Draft a new release**；
-2. Choose a tag → `v0.1.0`；
+2. Choose a tag → `v1.0.0`；
 3. 写 Release notes；
 4. **Publish release**。
 

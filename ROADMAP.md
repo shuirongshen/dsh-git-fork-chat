@@ -3,14 +3,14 @@
 GitChat treats conversation context as a Git-like object: any turn can be forked into a real
 child session that inherits the exact context that led to it.
 
-Today the tree is a **read model** derived from DeepSeek Harness session logs. v0.1 ships forks,
+Today the tree is a **read model** derived from DeepSeek Harness session logs. v1.0 ships forks,
 archive/restore, and JSON export. The plugin duplicates no conversation state; the DSH session
 log remains the source of truth.
 
 This document describes direction, not commitment. Scope may change and **no release dates are
 promised**.
 
-## Near term — v0.1.x
+## Near term — v1.x
 
 Smaller deliverables that stand on their own, independent of V2.0:
 
@@ -23,20 +23,20 @@ Smaller deliverables that stand on their own, independent of V2.0:
 
 > **Fork → Diff → Merge / Discard**
 
-### Relationship to v0.1
+### Relationship to v1.0
 
 V2.0 is additive. It extends this plugin; it does not replace it.
 
 - **One plugin, one install, one tree.** Exploration branches appear in the same conversation
   tree, not in a second application.
-- **The v0.1 view stays the default.** With no exploration open, GitChat behaves exactly as it
+- **The current view stays the default.** With no exploration open, GitChat behaves exactly as it
   does today: same tree, same fork, same archive, same export.
 - **The tree model is extended, not rewritten.** New node attributes are optional and existing
   exports stay readable.
 - **The plugin boundary is unchanged.** Still a native dual-face plugin, still loopback-only,
   still no model-facing surface by default.
 - **Versioning is incremental.** `V2.0` is a milestone name, not a breaking release. Steps ship
-  as `0.2`, `0.3`, and so on; `1.0` is reserved for a stable surface.
+  as `1.1`, `1.2`, and so on; `2.0` is reserved for a genuinely breaking change.
 - **Bounded for later.** The exploration layer keeps its own module boundary, so it could be
   extracted later without a rewrite — but it is not separated today.
 

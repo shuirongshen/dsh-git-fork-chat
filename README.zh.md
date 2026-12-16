@@ -13,7 +13,7 @@
 [![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-%E2%89%A5%200.2.1--rc.3-4d6bfe?style=flat-square)](#环境要求)
 [![React Flow](https://img.shields.io/badge/React%20Flow-12-ff0072?style=flat-square)](https://reactflow.dev)
 [![Node](https://img.shields.io/badge/Node-22%2B-339933?style=flat-square)](#环境要求)
-[![Status](https://img.shields.io/badge/status-early%20preview-f59e0b?style=flat-square)](#路线图)
+[![Status](https://img.shields.io/badge/status-v1.0.0%20stable-2ea44f?style=flat-square)](#路线图)
 
 [English](README.md) · [简体中文](README.zh.md)
 
@@ -356,7 +356,7 @@ cordis.patch.yml profile bundle patch：插入 ui-gitchat
 
 ## 路线图
 
-GitChat 0.1 是预览版。[ROADMAP.md](ROADMAP.md) 说明了方向，其中包括 **V2.0 —— Agent 探索**：围绕四个操作展开，Fork → Diff → Merge / Discard。
+GitChat 1.0 是首个稳定版。[ROADMAP.md](ROADMAP.md) 说明了方向，其中包括 **V2.0 —— Agent 探索**：围绕四个操作展开，Fork → Diff → Merge / Discard。
 
 ## 参与贡献
 

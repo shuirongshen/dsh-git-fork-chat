@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.0.0 - 2026-12-16
+
+First stable release. Everything from the 0.1.0 preview, unchanged, with repository links and
+documentation finalized.
+
+### Highlights
+
+- Native DSH conversation tree: fork any closed turn with exact context inheritance.
+- Visual tree with React Flow + Dagre, light/dark/dynamic-range themes, and hover/focus tooltips.
+- Non-destructive branch archive/restore with rollback, plus full-tree JSON export.
+- Standalone preview, Chinese/English UI, and automated tests.
+- Repository metadata, CI, contributing/security guides, and the V2.0 Agent Exploration roadmap.
+
+No breaking changes from 0.1.0.
+
 ## 0.1.0
 
 Initial public preview.

@@ -50,8 +50,8 @@ git push -u origin main
 ## 3. Tag the first release (optional)
 
 ```bash
-git tag -a v0.1.0 -m "GitChat 0.1.0"
-git push origin v0.1.0
+git tag -a v1.0.0 -m "GitChat 1.0.0"
+git push origin v1.0.0
 ```
 
 Then create a GitHub Release from the tag and attach the repository source. The plugin is installed from a source link, not from npm.

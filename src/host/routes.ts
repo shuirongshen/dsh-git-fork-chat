@@ -27,7 +27,7 @@ import {
 
 /** Package identity echoed by /gitchat/ping. */
 const PACKAGE_NAME = 'dsh-gitchat'
-const PACKAGE_VERSION = '0.1.0'
+const PACKAGE_VERSION = '1.0.0'
 /** Short cache to absorb mount/refresh double-fetches without hiding forks. */
 const CACHE_TTL_MS = 1_500
 /** Concurrent session-log reads. */

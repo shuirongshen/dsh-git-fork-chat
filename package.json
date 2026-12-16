@@ -1,6 +1,6 @@
 {
   "name": "dsh-gitchat",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "GitChat - a Git-like conversation tree for DeepSeek Harness: visual session forks, branch management, and JSON export.",
   "keywords": [
     "deepseek-harness",
